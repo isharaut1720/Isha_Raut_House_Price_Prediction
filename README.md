@@ -22,7 +22,7 @@ Scikit-learn
 Joblib
 
 📂 Project Structure
-Isha_Raut_House_Price_Prediction/
+def/
 │
 ├── app.py                    # Streamlit application (UI + prediction logic)
 ├── House Price India.csv     # Dataset used for training the model
