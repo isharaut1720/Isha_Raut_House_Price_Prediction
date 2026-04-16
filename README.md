@@ -22,10 +22,13 @@ Scikit-learn
 Joblib
 
 📂 Project Structure
-├── app.py
-├── Random_search.pkl
-├── requirements.txt
-└── README.md
+Isha_Raut_House_Price_Prediction/
+│
+├── app.py                    # Streamlit application (UI + prediction logic)
+├── House Price India.csv     # Dataset used for training the model
+├── Random_search.pkl         # Trained ML model (saved using joblib)
+├── requirements.txt          # Project dependencies
+└── README.md                 # Project documentation
 
 ▶️ How to Run
 1. Clone the repository
